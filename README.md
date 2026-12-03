@@ -231,7 +231,7 @@ A doctor-focused appointment management platform designed to simplify patient bo
 I'm interested in connecting with developers, engineering teams, and people building meaningful software products.
 
 - 💻 **GitHub:** [@pankaj9837](https://github.com/pankaj9837)
-- 💼 **LinkedIn:** https://www.linkedin.com/in/pankaj-sahu-637698274)
+- 💼 **LinkedIn:** https://www.linkedin.com/in/pankaj-sahu-637698274
 - 📧 **Email:** pankajji442@gmail.com
 
 ---

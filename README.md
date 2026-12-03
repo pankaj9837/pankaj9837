@@ -65,5 +65,5 @@ Building production-ready software, improving system design, and developing scal
 ### Connect With Me
 
 - GitHub: https://github.com/pankaj9837
-- LinkedIn: [Your LinkedIn URL]
-- Portfolio: [Your Portfolio URL]
+- LinkedIn: https://www.linkedin.com/in/pankaj-sahu-637698274
+  

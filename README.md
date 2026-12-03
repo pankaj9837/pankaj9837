@@ -1,180 +1,247 @@
 # Hi, I'm Pankaj Sahu 👋
 
-### Full-Stack Developer | SaaS & Business Application Engineer
+### Full-Stack Developer | SaaS Engineer | Business Application Developer
 
-I build scalable web applications, SaaS platforms, and business management systems that solve real-world problems.
+I build scalable web applications, SaaS platforms, and business management systems that solve real-world business problems.
 
-I enjoy working across the full development lifecycle — from designing responsive user interfaces and developing REST APIs to database architecture, integrations, and deployment.
+With 2+ years of development experience, I work across frontend development, backend engineering, database design, API integrations, and application deployment.
 
-\
+I enjoy transforming business requirements into practical, maintainable, and reliable software solutions.
 
+[![GitHub](https://img.shields.io/badge/GitHub-pankaj9837-181717?style=flat-square&logo=github)](https://github.com/pankaj9837)
+[![Location](https://img.shields.io/badge/Location-India-138808?style=flat-square&logo=googlemaps&logoColor=white)](https://github.com/pankaj9837)
 
 ---
 
 ## 👨‍💻 About Me
 
-- 💼 Full-Stack Developer with 2+ years of development experience.
-- 🚀 Building SaaS platforms and business automation solutions.
-- ⚛️ Experienced in React.js, JavaScript, Python, and FastAPI.
-- 🗄️ Working with MongoDB, Firebase, and REST APIs.
-- 🔐 Implementing authentication, JWT, role-based access, and multi-tenant architectures.
-- 🔗 Integrating payment gateways, WhatsApp Cloud API, and third-party services.
-- 📈 Interested in scalable backend systems, clean architecture, and product engineering.
+- 💼 Full-Stack Developer with 2+ years of professional experience.
+- 🚀 Building SaaS platforms, ERP systems, and business applications.
+- ⚛️ Developing modern frontend applications using React.js and JavaScript.
+- 🐍 Building backend services and REST APIs using Python, FastAPI, and Flask.
+- 🗄️ Working with MongoDB and Firebase databases.
+- 🔐 Implementing JWT authentication, role-based access control, and multi-tenant architecture.
+- 🔗 Integrating WhatsApp Cloud API, Razorpay, and third-party services.
+- 📦 Experienced in application development, database migration, and deployment.
+- 📚 Continuously learning system design, Docker, cloud infrastructure, and DevOps.
 
 ---
 
-## 🛠️ Technical Skills
+# 🛠️ Technical Skills & Expertise
 
-### Frontend Development
+## 1. Frontend Development
 
+- React.js
+- JavaScript (ES6+)
+- HTML5 & CSS3
+- Tailwind CSS
+- Vite
+- Responsive Web Design
+- Component-Based Architecture
+- State Management
+- REST API Integration
+- Progressive Web Applications (PWA)
 
+## 2. Backend Development
 
+- Python
+- FastAPI
+- Flask
+- RESTful API Development
+- API Integration & Development
+- JWT Authentication
+- Role-Based Access Control (RBAC)
+- Multi-Tenant Application Architecture
+- Request Validation & Error Handling
+- Backend Business Logic Development
 
+## 3. Database & Data Management
 
-\
+- MongoDB
+- Firebase Realtime Database
+- Firebase Authentication
+- Database Schema Design
+- CRUD Operations
+- Data Migration
+- Query Optimization
+- Data Validation
+- Transaction & Ledger Management
 
+## 4. Authentication & Security
 
-### Backend Development
+- JWT-Based Authentication
+- Access Control & Permissions
+- Role-Based Authorization
+- Protected API Endpoints
+- Environment Variable Management
+- Secure API Integration
 
+## 5. Third-Party Integrations
 
+- WhatsApp Cloud API (Meta)
+- Razorpay Payment Gateway
+- REST API Integrations
+- Webhook Integration
+- Automated Notifications
+- Payment & Billing Workflows
 
-\
+## 6. DevOps, Deployment & Tools
 
+- Git & GitHub
+- Docker
+- Netlify
+- AWS
+- CI/CD Fundamentals
+- Environment Configuration
+- Production Deployment
+- Application Debugging & Maintenance
 
-### Databases
+## 7. Software Engineering & Architecture
 
-\
+- SaaS Application Development
+- Multi-Tenant Architecture
+- Modular Application Design
+- Reusable Component Architecture
+- Business Process Automation
+- ERP & Business Management Systems
+- API-Driven Application Development
+- Database Migration & Integration
 
+### Technology Stack
 
-### Authentication & Integrations
-
-
-\
-
-
-### Tools & Deployment
-
-
-
-
-\
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,vite,python,fastapi,flask,mongodb,firebase,docker,aws,git,github&perline=8" alt="Technology stack" />
+</p>
 
 ---
 
-## 🚀 Featured Projects
+# 🚀 Featured Projects
 
-### 1. Sadapoorna Traders ERP
+## 1. Sadapoorna Traders ERP
 
-**Business Management & Enterprise Resource Planning**
+**Enterprise Resource Planning | Business Management System**
 
-A business management platform designed to digitize trading operations and streamline business workflows.
+A business management platform developed to digitize trading operations and streamline day-to-day business workflows.
 
-**Key Features**
+### Key Features
 
 - Sales and order management
 - Inventory and stock management
 - Customer credit and ledger management
 - GST billing and discount calculations
-- Staff management and role-based access
+- Staff management and role-based permissions
 - Payment collection and cash management
+- Customer outstanding tracking
 - WhatsApp billing notifications
+- Business reporting and operational workflows
 
-**Technology:** React.js, Vite, Python, FastAPI, MongoDB, JWT
+**Technology Stack:** React.js, Vite, Python, FastAPI, MongoDB, JWT, WhatsApp Cloud API.
 
-**Project:** Commercial project / Source code not publicly shared.
+**Project Type:** Commercial application. Source code is private.
 
 ---
 
-### 2. Mandi Credit Book
+## 2. Mandi Credit Book
 
 **Multi-Tenant SaaS | Financial & Credit Management**
 
-A SaaS platform designed for vegetable mandi traders to manage customer accounts, credit transactions, and payment records.
+A SaaS application designed for vegetable mandi traders to manage customer accounts, credit transactions, payment records, and outstanding balances.
 
-**Key Features**
+### Key Features
 
-- Multi-tenant architecture
+- Multi-tenant application architecture
 - Customer credit management
 - Payment tracking and ledger management
 - FIFO payment allocation
 - Custom customer identification
 - REST API architecture
 - MongoDB-based data management
+- JWT-based authentication
+- Pagination and structured data handling
 
-**Technology:** React.js, Vite, Tailwind CSS, FastAPI, MongoDB, JWT
+**Technology Stack:** React.js, Vite, Tailwind CSS, Python, FastAPI, MongoDB, JWT.
 
-🔗 **Repository:** [Mandi Credit Book](https://github.com/pankaj9837/Mandi_Credit_Book)
+🔗 **GitHub Repository:** [Mandi Credit Book](https://github.com/pankaj9837/Mandi_Credit_Book)
 
 ---
 
-### 3. Doctor Appointment SaaS
+## 3. Doctor Appointment SaaS
 
-**Healthcare Appointment & Booking Management**
+**Healthcare Technology | Appointment & Booking Management**
 
 A doctor-focused appointment management platform designed to simplify patient booking and daily appointment operations.
 
-**Key Features**
+### Key Features
 
 - Doctor-specific appointment booking
 - Appointment slot configuration
 - Time buffers and patient limits
 - Daily appointment reporting
-- WhatsApp Cloud API integration
 - Doctor onboarding and profile management
+- WhatsApp Cloud API integration
+- Appointment scheduling workflows
+- Backend API development
 
-**Technology:** React.js, Python, FastAPI, REST APIs, WhatsApp Cloud API
+**Technology Stack:** React.js, Python, FastAPI, REST APIs, WhatsApp Cloud API.
 
-**Project:** Commercial development project / Source code not publicly shared.
-
----
-
-## 🏗️ Engineering Interests
-
-- Multi-tenant SaaS architecture
-- REST API design and development
-- Database schema design and optimization
-- Authentication and authorization
-- Business process automation
-- Payment and third-party integrations
-- Production deployment and application maintenance
+**Project Type:** Commercial development project. Source code is private.
 
 ---
 
-## 📚 Currently Learning
+# 🏗️ Engineering Interests
 
-- 🐳 Docker and containerization
-- ⚙️ CI/CD pipelines
-- ☁️ AWS cloud deployment
-- 🏛️ System design and scalable architecture
-- 🔧 DevOps and production engineering practices
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=pankaj9837&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=pankaj9837\&show_icons=true\&theme=github_dark\&hide_border=true\&include_all_commits=true)" height="165" alt="GitHub statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=pankaj9837&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=pankaj9837\&layout=compact\&theme=github_dark\&hide_border=true)" height="165" alt="Most used languages" /> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=pankaj9837&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=pankaj9837\&theme=github-dark-blue\&hide_border=true)" alt="GitHub contribution streak" /> \</p>
+- Scalable SaaS Application Architecture
+- Multi-Tenant Systems
+- REST API Design and Development
+- Database Schema Design and Optimization
+- Authentication and Authorization
+- Business Process Automation
+- ERP and Financial Management Systems
+- Payment Gateway Integration
+- Third-Party API Integrations
+- Production Application Development
 
 ---
 
-## 🤝 Let's Connect
+# 📚 Currently Learning
+
+- 🐳 Docker and Containerization
+- ⚙️ CI/CD Pipelines
+- ☁️ AWS Cloud Infrastructure
+- 🏛️ System Design and Scalable Architecture
+- 🔧 DevOps and Production Engineering
+
+---
+
+# 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=pankaj9837&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pankaj9837&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Most used programming languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=pankaj9837&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+---
+
+# 🤝 Connect With Me
 
 I'm interested in connecting with developers, engineering teams, and people building meaningful software products.
 
-- 💻 GitHub: [@pankaj9837](https://github.com/pankaj9837)
-- 💼 LinkedIn: Add your LinkedIn profile URL
-- 🌐 Portfolio: Add your portfolio website
+- 💻 **GitHub:** [@pankaj9837](https://github.com/pankaj9837)
+- 💼 **LinkedIn:** [Add your LinkedIn URL]
+- 🌐 **Portfolio:** [Add your portfolio URL]
+- 📧 **Email:** [Add your professional email]
 
 ---
 
-\<p align="center">
-&#x20; \<b>Build. Learn. Improve. Repeat.\</b>
-&#x20; \<br/>
-&#x20; \<i>Turning real-world problems into practical software solutions.\</i>
-\</p>
-
+<p align="center">
+  <b>Build. Learn. Improve. Repeat.</b>
+  <br/>
+  <i>Turning real-world problems into practical software solutions.</i>
+</p>
  
 # Hi, I'm Pankaj 👋
 
